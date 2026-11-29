@@ -122,6 +122,7 @@
   "FortiGate-400E-BYPASS:End of Order:expired": "2026-07-30",
   "FortiGate-60E-POE:Last Service Extension:expired": "2026-10-14",
   "FortiGate-60E-POE:Last Service Extension:upcoming": "2026-10-14",
+  "FortiGate-60E:End of Support:upcoming": "2026-12-29",
   "FortiGate-80E:End of Support:expired": "2026-08-17",
   "FortiGate-81E:End of Support:expired": "2026-11-14",
   "FortiGate-81E:End of Support:upcoming": "2026-11-14",
