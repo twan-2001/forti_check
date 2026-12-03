@@ -3750,6 +3750,16 @@
     "Last Supported Software Version": "N/A"
   },
   {
+    "title": "FortiGate-7030E-QSFP28-USG",
+    "guid": "244103b96a04c0d7ca2e48fadf5475e830bfbe581e7ea07d5c824cb98600bacf",
+    "pubDate": "Tue, 01 Dec 2026 23:10:24 -0800",
+    "category": "FortiGate",
+    "End of Order": "2027-03-02",
+    "Last Service Extension": "2031-03-02",
+    "End of Support": "2032-03-02",
+    "Last Supported Software Version": "N/A"
+  },
+  {
     "title": "FortiGate-7040E-1",
     "guid": "ee487228b6c9238b554661d5a826235f0f4bbb94436f853ac21e10e7ef8a1134",
     "pubDate": "Fri, 01 May 2020 10:36:18 -0700",
@@ -3817,6 +3827,16 @@
     "End of Order": "2017-12-14",
     "Last Service Extension": "2023-12-31",
     "End of Support": "2024-12-31",
+    "Last Supported Software Version": "N/A"
+  },
+  {
+    "title": "FortiGate-7040E-8-USG",
+    "guid": "244103b96a04c0d7ca2e48fadf5475e830bfbe581e7ea07d5c824cb98600bacf",
+    "pubDate": "Tue, 01 Dec 2026 23:10:24 -0800",
+    "category": "FortiGate",
+    "End of Order": "2027-03-02",
+    "Last Service Extension": "2031-03-02",
+    "End of Support": "2032-03-02",
     "Last Supported Software Version": "N/A"
   },
   {

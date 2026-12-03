@@ -140,6 +140,16 @@
     "Last Supported Software Version": "N/A"
   },
   {
+    "title": "FIM-7904E-USG",
+    "guid": "244103b96a04c0d7ca2e48fadf5475e830bfbe581e7ea07d5c824cb98600bacf",
+    "pubDate": "Tue, 01 Dec 2026 23:10:24 -0800",
+    "category": "FortiGateModule",
+    "End of Order": "2027-03-02",
+    "Last Service Extension": "2031-03-02",
+    "End of Support": "2032-03-02",
+    "Last Supported Software Version": "N/A"
+  },
+  {
     "title": "FMC-C20 Module",
     "guid": "2aec56e28a530fa30948ef879e4593688e00df15bfffafc2a1fbd20fa9fec74a",
     "pubDate": "Mon, 30 Jan 2017 13:21:30 -0800",
