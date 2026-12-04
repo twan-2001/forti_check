@@ -200,6 +200,26 @@
     "Last Supported Software Version": "N/A"
   },
   {
+    "title": "FN-TRAN-SFP+BD27",
+    "guid": "1cfbace1f59317976ac111fa7de967f98430e66e57c6f8a6d3fb9b3de4d0e0a1",
+    "pubDate": "Thu, 03 Dec 2026 23:10:22 -0800",
+    "category": "Accessory",
+    "End of Order": "2027-03-04",
+    "Last Service Extension": "2031-03-04",
+    "End of Support": "2032-03-04",
+    "Last Supported Software Version": "N/A"
+  },
+  {
+    "title": "FN-TRAN-SFP+BD33",
+    "guid": "1cfbace1f59317976ac111fa7de967f98430e66e57c6f8a6d3fb9b3de4d0e0a1",
+    "pubDate": "Thu, 03 Dec 2026 23:10:22 -0800",
+    "category": "Accessory",
+    "End of Order": "2027-03-04",
+    "Last Service Extension": "2031-03-04",
+    "End of Support": "2032-03-04",
+    "Last Supported Software Version": "N/A"
+  },
+  {
     "title": "FN-TRAN-SFP+ER",
     "guid": "0e041145125576a4c6a7b9e46f4a4ca019154b1fcf124ce32ba043cb85116d99",
     "pubDate": "Fri, 05 Jun 2026 00:10:31 -0700",
