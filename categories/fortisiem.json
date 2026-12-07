@@ -20,6 +20,16 @@
     "Last Supported Software Version": "N/A"
   },
   {
+    "title": "FortiSIEM-2200G",
+    "guid": "86819d4ae349cc071c887996a991115314e10997c9d4f4adf2b4d7c0e7495d3f",
+    "pubDate": "Sun, 06 Dec 2026 23:10:16 -0800",
+    "category": "FortiSIEM",
+    "End of Order": "2027-03-07",
+    "Last Service Extension": "2031-03-07",
+    "End of Support": "2032-03-07",
+    "Last Supported Software Version": "N/A"
+  },
+  {
     "title": "FortiSIEM-3500F",
     "guid": "6e6c2047b93d0191e77dc8baaf4674f80e5a198e362b4d543e36716d7f38fa30",
     "pubDate": "Tue, 01 Sep 2020 06:16:15 -0700",
