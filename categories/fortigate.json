@@ -3490,36 +3490,6 @@
     "Last Supported Software Version": "7.4.0"
   },
   {
-    "title": "FortiGate-61F",
-    "guid": "c4ae98987da53f6181fe1550bcc6ea553ee80089b6f9d7ba52d4753980741776",
-    "pubDate": "Thu, 15 Oct 2026 00:10:26 -0700",
-    "category": "FortiGate",
-    "End of Order": "2027-01-13",
-    "Last Service Extension": "2031-01-13",
-    "End of Support": "2032-01-13",
-    "Last Supported Software Version": "N/A"
-  },
-  {
-    "title": "FortiGate-61F-LENC",
-    "guid": "c4ae98987da53f6181fe1550bcc6ea553ee80089b6f9d7ba52d4753980741776",
-    "pubDate": "Thu, 15 Oct 2026 00:10:26 -0700",
-    "category": "FortiGate",
-    "End of Order": "2027-01-13",
-    "Last Service Extension": "2031-01-13",
-    "End of Support": "2032-01-13",
-    "Last Supported Software Version": "N/A"
-  },
-  {
-    "title": "FortiGate-61F-USG",
-    "guid": "c4ae98987da53f6181fe1550bcc6ea553ee80089b6f9d7ba52d4753980741776",
-    "pubDate": "Thu, 15 Oct 2026 00:10:26 -0700",
-    "category": "FortiGate",
-    "End of Order": "2027-01-13",
-    "Last Service Extension": "2031-01-13",
-    "End of Support": "2032-01-13",
-    "Last Supported Software Version": "N/A"
-  },
-  {
     "title": "FortiGate-620B",
     "guid": "750360cc45a54ab0f863901467362415deabd1423e46c6dfd0d11508d96c8842",
     "pubDate": "Wed, 14 Feb 2018 13:18:17 -0800",
