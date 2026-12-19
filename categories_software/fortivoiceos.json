@@ -82,12 +82,12 @@
   },
   {
     "title": "FortiVoiceOS 7.0",
-    "guid": "305aa812b3fc0015ec4e4129a5467fc693388843c02dbd17e2cef26a889754c0",
-    "pubDate": "Tue, 02 Jan 2024 12:13:37 -0800",
+    "guid": "bc585a00ea9fa1fd1bbab61d13e2ca85384827463c8500355335f728768f6c6e",
+    "pubDate": "Fri, 18 Dec 2026 11:02:50 -0800",
     "category": "FortiVoiceOS",
     "Release": "2023-07-27",
     "End of Engineering Support": "2026-07-27",
-    "End of Support": "2028-01-27"
+    "End of Support": "2026-12-15"
   },
   {
     "title": "FortiVoiceOS 7.2",
